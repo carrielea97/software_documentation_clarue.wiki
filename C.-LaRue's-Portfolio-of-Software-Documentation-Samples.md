@@ -14,4 +14,4 @@ Now I will insert an image.
 
 ![A lizard on a waste management can](https://github.com/carrielea97/software_documentation_clarue/blob/main/20110920-IMG_0252.jpg)
 
-Contact C. LaRue at[cllarue@gmail.com](mailto:cllarue@gmail.com)
+Contact C. LaRue at [cllarue@gmail.com](mailto:cllarue@gmail.com)
