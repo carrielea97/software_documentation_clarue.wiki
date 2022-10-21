@@ -1,4 +1,6 @@
-# Title of my document
+# Title of my document                   
+                                           
+                                           
 ## subtitle
 
 Here is my documentation.
@@ -17,3 +19,7 @@ Now I will insert an image.
 Contact C. LaRue at [cllarue@gmail.com](mailto:cllarue@gmail.com)
 
 Contact at [Carrie LaRue](mailto:cllarue@gmail.com)
+
+# Table of Contents
+1. [Title of My Document](Title-of-my-document)
+2. [My Topic Subtitle](Subtitle)
