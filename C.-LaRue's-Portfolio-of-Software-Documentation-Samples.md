@@ -9,3 +9,7 @@ I am going to make a table.
 ----|----|----|----
 |text 1|text2|text3|text 4|
 |how ya|like|me|now?|
+
+Now I will insert an image.
+
+![A lizard on a waste management can](https://github.com/carrielea97/software_documentation_clarue/blob/main/20110920-IMG_0252.jpg)
