@@ -8,10 +8,11 @@ Grandma wants to buy a $1 cup of coffee and a $2 sandwich. (This sounds like a w
 3. When you see the Calculator app at the top of the screen, tap it.
 
 # Use the Calculator to Sum Two Numbers
-1. Click on the 1 for the cost of the coffee.
-2. Click on the plus (+) sign.
-3. Click on the 2 for the price of the sandwich.
-4. Click on the equal (=) sign to complete the sum.
+1. Tap the 1 for the cost of the coffee.
+2. Tap the plus (+) sign.
+3. Tap the 2 for the price of the sandwich.
+4. Tap the equal (=) sign to complete the sum.
+5. The answer will appear on the screen.
 
 You should get an answer of 3. Grandma will pay $3 for her coffee and sandwich.
 
