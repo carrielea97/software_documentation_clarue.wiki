@@ -7,7 +7,7 @@ Grandma wants to buy a $1 cup of coffee and a $2 sandwich. (This sounds like a w
 2. In the search bar above the dock, type "calculator."
 3. When you see the Calculator app at the top of the screen, tap it.
 
-#Use the Calculator to Sum Two Numbers
+# Use the Calculator to Sum Two Numbers
 1. Click on the 1 for the cost of the coffee.
 2. Click on the plus (+) sign.
 3. Click on the 2 for the price of the sandwich.
